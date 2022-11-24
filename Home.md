@@ -1,7 +1,7 @@
 Welcome to the fikalistan-web wiki!
 
 
-## ToC
+## Table of Content
 
 - [Feature requests](#feature-requests)
 
@@ -10,3 +10,6 @@ Welcome to the fikalistan-web wiki!
 - Change responsible for a specific event.
 - Support for more than one fika type per event.
 - Suggestions for places to buy fika.
+- Possibility to have no responsible at all.
+- Track cost or have a common account for buying fika.
+- Helm chart to easily setup the system in Kubernetes.
